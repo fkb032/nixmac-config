@@ -1,0 +1,27 @@
+node_modules
+result
+release
+dist
+dist-electron
+
+# macOS
+.DS_Store
+
+# Nix
+.direnv/
+local.nix
+
+# Secrets bundle — contains API keys, OAuth tokens, sensitive memories
+# Transfer via AirDrop/USB/scp, NEVER commit
+.dotfiles-secrets/
+
+# Personal dotfiles — machine-specific, contain company/personal metadata
+dotfiles/
+sync-dotfiles.sh
+bootstrap.sh
+
+# Editor/tool state
+.claude.json
+.secrets.sh
+.codex-review/
+*.pyc
